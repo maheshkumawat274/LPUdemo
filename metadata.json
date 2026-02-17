@@ -1,0 +1,7 @@
+{
+  "name": "LPUNEST 2026 Guidance Hub",
+  "description": "A professional educational guidance platform for LPUNEST 2026 aspirants, featuring AI-powered preparation support and comprehensive exam information.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
